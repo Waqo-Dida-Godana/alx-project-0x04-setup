@@ -1,21 +1,23 @@
 {
-  "name": "alx-project-0x04-setup",
+  "name": "alx-project-0x03",
   "version": "1.0.0",
-  "description": "alx-project-0x04-setup",
-  "main": "index.js",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Waqo-Dida-Godana/alx-project-0x04-setup.git"
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/Waqo-Dida-Godana/alx-project-0x04-setup/issues"
-  },
-  "homepage": "https://github.com/Waqo-Dida-Godana/alx-project-0x04-setup#readme"
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "typescript": "latest"
+  }
 }
